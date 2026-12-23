@@ -1,9 +1,20 @@
 [gd_scene format=3 uid="uid://bf3ytgb6c1ajk"]
 
+[ext_resource type="Texture2D" uid="uid://ds7ne4v0xkujg" path="res://assets/Desktop fishing pet placeholder.png" id="1_dvpi0"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_w7ipn"]
+height = 91.319954
+
 [node name="Node2D" type="Node2D" unique_id=850769466]
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1511141530]
+[node name="Pet" type="Sprite2D" parent="." unique_id=993301477]
+texture = ExtResource("1_dvpi0")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1297310833]
+rotation = 1.5707964
+scale = Vector2(-0.44336796, 1.2134904)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=954927603]
+position = Vector2(-2, 2)
+scale = Vector2(-1.6546783, 0.17520817)
+shape = SubResource("CapsuleShape2D_w7ipn")
